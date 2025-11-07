@@ -1,0 +1,75 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\WINNER\\source\\repos\\ConsoleApp18\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0CC1B8C1-DE5C-4677-83E0-ABD7F92FCE9C}|ConsoleApp18\\ConsoleApp18.csproj|c:\\users\\winner\\source\\repos\\consoleapp18\\consoleapp18\\reports.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0CC1B8C1-DE5C-4677-83E0-ABD7F92FCE9C}|ConsoleApp18\\ConsoleApp18.csproj|solutionrelative:consoleapp18\\reports.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0CC1B8C1-DE5C-4677-83E0-ABD7F92FCE9C}|ConsoleApp18\\ConsoleApp18.csproj|c:\\users\\winner\\source\\repos\\consoleapp18\\consoleapp18\\reportgenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0CC1B8C1-DE5C-4677-83E0-ABD7F92FCE9C}|ConsoleApp18\\ConsoleApp18.csproj|solutionrelative:consoleapp18\\reportgenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0CC1B8C1-DE5C-4677-83E0-ABD7F92FCE9C}|ConsoleApp18\\ConsoleApp18.csproj|c:\\users\\winner\\source\\repos\\consoleapp18\\consoleapp18\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0CC1B8C1-DE5C-4677-83E0-ABD7F92FCE9C}|ConsoleApp18\\ConsoleApp18.csproj|solutionrelative:consoleapp18\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Reports.cs",
+              "DocumentMoniker": "C:\\Users\\WINNER\\source\\repos\\ConsoleApp18\\ConsoleApp18\\Reports.cs",
+              "RelativeDocumentMoniker": "ConsoleApp18\\Reports.cs",
+              "ToolTip": "C:\\Users\\WINNER\\source\\repos\\ConsoleApp18\\ConsoleApp18\\Reports.cs",
+              "RelativeToolTip": "ConsoleApp18\\Reports.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAABUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T10:10:00.513Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ReportGenerator.cs",
+              "DocumentMoniker": "C:\\Users\\WINNER\\source\\repos\\ConsoleApp18\\ConsoleApp18\\ReportGenerator.cs",
+              "RelativeDocumentMoniker": "ConsoleApp18\\ReportGenerator.cs",
+              "ToolTip": "C:\\Users\\WINNER\\source\\repos\\ConsoleApp18\\ConsoleApp18\\ReportGenerator.cs",
+              "RelativeToolTip": "ConsoleApp18\\ReportGenerator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T10:07:27.145Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\WINNER\\source\\repos\\ConsoleApp18\\ConsoleApp18\\Program.cs",
+              "RelativeDocumentMoniker": "ConsoleApp18\\Program.cs",
+              "ToolTip": "C:\\Users\\WINNER\\source\\repos\\ConsoleApp18\\ConsoleApp18\\Program.cs",
+              "RelativeToolTip": "ConsoleApp18\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T10:07:02.637Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
